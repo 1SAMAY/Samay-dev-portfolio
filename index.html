@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Samay Dudharejiya | Full-Stack Developer</title>
+    <title>Samay Dudharejiya | Full-Stack Developer · Security &amp; AI Tools</title>
     <meta name="theme-color" content="#050a0f" />
     <link rel="canonical" href="https://samay-dev-portfolio.vercel.app/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Samay Dudharejiya | Full-Stack Developer" />
+    <meta property="og:title" content="Samay Dudharejiya | Full-Stack Developer · Security &amp; AI Tools" />
     <meta property="og:description" content="Full-stack projects across security tools, OCR, browser extensions, and desktop apps." />
     <meta property="og:url" content="https://samay-dev-portfolio.vercel.app/" />
     <meta property="og:image" content="https://samay-dev-portfolio.vercel.app/og-preview.png" />
@@ -15,11 +15,11 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Samay Dudharejiya, full-stack developer building security and AI tools" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Samay Dudharejiya | Full-Stack Developer" />
+    <meta name="twitter:title" content="Samay Dudharejiya | Full-Stack Developer · Security &amp; AI Tools" />
     <meta name="twitter:description" content="Full-stack projects across security tools, OCR, browser extensions, and desktop apps." />
     <meta name="twitter:image" content="https://samay-dev-portfolio.vercel.app/og-preview.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Samay Dudharejiya","url":"https://samay-dev-portfolio.vercel.app/","email":"mailto:samay4932@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Junagadh","addressRegion":"Gujarat","addressCountry":"IN"},"sameAs":["https://github.com/1SAMAY","https://www.LinkedIn profile/"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Samay Dudharejiya","url":"https://samay-dev-portfolio.vercel.app/","email":"mailto:samay4932@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Junagadh","addressRegion":"Gujarat","addressCountry":"IN"},"sameAs":["https://github.com/1SAMAY","https://www.linkedin.com/in/samay-dudhrejiya/"]}</script>
     <meta
       name="description"
       content="Samay Dudharejiya is a full-stack developer building security and AI tools, OCR apps, browser extensions, and desktop software."
@@ -32,30 +32,31 @@
     />
   </head>
   <body>
-    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div id="ambient-particles" aria-hidden="true"></div>
     <div class="bg-grid"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
+    <div class="ambient-shape ambient-shape-one" aria-hidden="true"></div>
+    <div class="ambient-shape ambient-shape-two" aria-hidden="true"></div>
 
     <header class="topbar">
       <a class="logo" href="#home">Samay Dudharejiya</a>
-      <nav class="nav">
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="nav" id="primary-nav">
         <a href="#home">Home</a>
         <a href="#work">Work</a>
-        <a href="#code-city">Code City</a>
         <a href="#about">About</a>
         <a href="#stack">Stack</a>
         <a href="#contact">Contact</a>
         <a class="resume" href="/Samay_Dudharejiya_Resume.pdf" download>RESUME</a>
       </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
-        Theme
-      </button>
+      <div class="header-settings">
+        <label class="background-control" title="Toggle background effects">
+          <input type="checkbox" data-background-toggle checked />
+          <span class="background-control__label">Effects</span>
+          <span class="background-switch" aria-hidden="true"><i></i></span>
+        </label>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">Theme</button>
+      </div>
     </header>
-    <div class="scroll-progress" aria-hidden="true">
-      <span data-scroll-progress></span>
-    </div>
-
     <main id="home">
       <section class="hero section">
         <div class="boot-card" data-boot-card>
@@ -83,8 +84,8 @@
             <p class="eyebrow">Available for freelance and full-time roles</p>
             <p class="kicker">INDIA - 2026</p>
             <h1>
-              HI, I&apos;M <span>Samay Dudharejiya</span><br />
-              I BUILD SECURITY<br />&amp; AI TOOLS.
+              FULL-STACK DEVELOPER<br />
+              <span>SECURITY &amp; AI TOOLS</span>
             </h1>
             <p class="lede">
               I build with Python, FastAPI, PHP, React, Next.js, and SQL—from OCR and AI tools to offline security software, desktop apps, and browser extensions.
@@ -92,18 +93,17 @@
 
             <div class="cta-row">
               <a class="button primary" href="#work">Explore Work</a>
-              <a class="button secondary" href="#code-city" data-enter-code-city>Enter Code City</a>
               <a class="button secondary" href="#contact">Let's Connect</a>
             </div>
 
             <div class="meta-grid">
               <div>
-                <span class="meta-value" data-featured-count>6</span>
-                <span class="meta-label">Featured projects</span>
+                <span class="meta-value" data-public-repo-count>—</span>
+                <span class="meta-label">Public repositories</span>
               </div>
               <div>
-                <span class="meta-value">2026</span>
-                <span class="meta-label">BCA graduate</span>
+                <span class="meta-value">29</span>
+                <span class="meta-label">Technologies used</span>
               </div>
               <div>
                 <span class="meta-value">M.Sc.</span>
@@ -143,11 +143,9 @@
       <section id="work" class="section">
         <div class="section-head">
           <p class="eyebrow">Selected Work</p>
-          <h2>FEATURED PROJECTS</h2>
-        <p class="count"><span data-project-count>14</span> / PROJECTS</p>
+          <h2>PUBLIC PROJECTS</h2>
+          <p class="count"><span data-project-count>—</span> / REPOSITORIES</p>
         </div>
-
-        <div class="project-spotlight" data-project-spotlight aria-hidden="true"></div>
 
         <div class="project-controls" aria-label="Project controls">
           <label class="project-search">
@@ -155,94 +153,42 @@
             <input
               type="search"
               data-project-search
-              placeholder="Search projects, stack, features"
+              placeholder="Search repositories, language, or topic"
               autocomplete="off"
             />
           </label>
 
-          <div class="project-filters" data-project-filters aria-label="Project filters">
-            <button class="filter-chip is-active" type="button" data-project-filter="All" aria-pressed="true">All</button>
-            <button class="filter-chip" type="button" data-project-filter="AI" aria-pressed="false">AI</button>
-            <button class="filter-chip" type="button" data-project-filter="Web" aria-pressed="false">Web</button>
-            <button class="filter-chip" type="button" data-project-filter="Extension" aria-pressed="false">Extension</button>
-            <button class="filter-chip" type="button" data-project-filter="Game" aria-pressed="false">Game</button>
-            <button class="filter-chip" type="button" data-project-filter="Security" aria-pressed="false">Security</button>
-            <button class="filter-chip" type="button" data-project-filter="Portfolio" aria-pressed="false">Portfolio</button>
-          </div>
+          <div class="project-filters" data-repo-filters aria-label="Filter repositories by language, topic, or category"></div>
         </div>
 
-        <p class="project-results" data-project-results aria-live="polite">14 projects ready</p>
+        <p class="project-results" data-repo-status aria-live="polite">Loading repositories…</p>
+        <p class="repo-updated" data-repo-updated></p>
+        <div class="project-grid" data-repository-grid aria-live="polite" aria-busy="true"></div>
 
-        <div class="featured-list" data-featured-projects></div>
-
-        <div class="more-head">
-          <p class="eyebrow">Other Work</p>
-          <button class="more-btn" type="button" data-more-toggle>Show more projects</button>
-        </div>
-
-        <div class="more-projects" data-more-projects data-collapsed="true" aria-hidden="true">
-          <div class="project-grid" data-other-projects></div>
-        </div>
-
-      </section>
-
-      <section id="code-city" class="section code-city-section">
-        <div class="section-head code-city-head">
-          <p class="eyebrow">Advanced Mode</p>
-          <h2>CODE CITY SIMULATION</h2>
-          <p class="count">v0.1.0 / LOCAL SOFTWARE CITY</p>
-        </div>
-
-        <div class="code-city-intro">
-          <div>
-            <p>
-              Enter a local, browser-only city generated from the portfolio project data.
-              Projects become cities, folders become districts, files become grounded buildings,
-              imports become roads, and health signals become traffic, score, and security layers.
-            </p>
-            <div class="cta-row">
-              <button class="button primary" type="button" data-enter-code-city>
-                Launch City
-              </button>
-              <a class="button secondary" href="#work">Normal Portfolio</a>
-            </div>
-          </div>
-          <div class="code-city-signal" aria-hidden="true">
-            <span>Buildings</span>
-            <span>Roads</span>
-            <span>Traffic</span>
-            <span>Security</span>
-          </div>
-        </div>
-
-        <div data-code-city-root class="code-city-root">
-          <div class="code-city-loading">
-            <p class="panel-title">city.boot</p>
-            <p>Preparing local project data. No cloud APIs. No external scanners.</p>
-          </div>
-        </div>
       </section>
 
       <section id="stack" class="section split">
         <div class="section-head">
           <p class="eyebrow">Arsenal</p>
           <h2>TECH STACK</h2>
-          <p class="count"><span data-tech-count>18</span> / TECHNOLOGIES</p>
+          <p class="count"><span data-tech-count>29</span> / TOOLS &amp; TECHNOLOGIES</p>
         </div>
 
         <div class="stack-groups">
-          <div><h3>Frontend</h3><p data-tech-list>HTML, CSS, JavaScript, React, Next.js, Tailwind, TypeScript</p></div>
-          <div><h3>Backend</h3><p data-tech-list>Python, FastAPI, PHP</p></div>
-          <div><h3>Data</h3><p data-tech-list>SQL, SQLite</p></div>
-          <div><h3>Security &amp; AI</h3><p>Offline code scanning, PDF encryption, OCR (<span data-tech-list>Tesseract</span>), Chrome extensions (<span data-tech-list>Manifest V3</span>)</p></div>
-          <div><h3>Desktop &amp; Tools</h3><p data-tech-list>Electron, Tkinter, Git, Figma</p></div>
+          <div><h3>Frontend</h3><p>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite</p></div>
+          <div><h3>Backend &amp; APIs</h3><p>Python, FastAPI, PHP, Node.js, REST APIs</p></div>
+          <div><h3>Data &amp; Storage</h3><p>SQL, SQLite, MySQL, local storage</p></div>
+          <div><h3>AI &amp; Computer Vision</h3><p>OCR, Tesseract, OpenCV, image-to-text workflows</p></div>
+          <div><h3>Security</h3><p>Offline code scanning, dependency checks, PDF encryption, browser security</p></div>
+          <div><h3>Browser &amp; Desktop</h3><p>Chrome Extensions, Manifest V3, Electron, Tkinter</p></div>
+          <div><h3>Tools &amp; Workflow</h3><p>Git, GitHub, Figma, Docker, npm</p></div>
         </div>
       </section>
 
       <section id="about" class="section about-section">
         <div class="about-copy">
           <p class="eyebrow">About</p>
-          <h2>SAMAY DUDHAREJIYA</h2>
+          <h2>ABOUT SAMAY</h2>
           <p>
             I&apos;m a full-stack developer from Junagadh, Gujarat, building practical software across web, desktop, and browser platforms. I completed my BCA in 2026 at BKNMU, CCSIT College, and am pursuing an M.Sc. in Information Technology. I&apos;m looking for freelance and full-time roles.
           </p>
@@ -251,17 +197,17 @@
         <div class="about-card">
           <p class="panel-title">quick links</p>
           <p>English · Hindi · Gujarati</p>
-          <a href="mailto:samay4932@gmail.com?subject=Portfolio%20Contact">samay4932@gmail.com</a>
-          <a href="https://github.com/1SAMAY" target="_blank" rel="noreferrer">
-            github.com/1SAMAY
-          </a>
-          <a
-            href="https://www.linkedin.com/in/samay-dudhrejiya/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn profile
-          </a>
+          <div class="social-links" aria-label="Contact and social links">
+            <a class="social-icon" href="mailto:samay4932@gmail.com?subject=Portfolio%20Contact" aria-label="Email Samay" title="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z"/><path d="m4 7 8 6 8-6"/></svg>
+            </a>
+            <a class="social-icon" href="https://github.com/1SAMAY" target="_blank" rel="noreferrer" aria-label="Samay on GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.2 1.3-4.2-2.2-5.8-2.7M14.8 21v-3.2a2.8 2.8 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.2 6a4.4 4.4 0 0 0-.1-3.3S17 2.4 14 4.4a12 12 0 0 0-6 0C5 2.4 3.9 2.7 3.9 2.7A4.4 4.4 0 0 0 3.8 6a4.7 4.7 0 0 0-1.3 3.6c0 4.7 2.8 5.7 5.5 6a2.8 2.8 0 0 0-.8 2.2V21"/></svg>
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/samay-dudhrejiya/" target="_blank" rel="noreferrer" aria-label="Samay on LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"/><circle cx="5" cy="5" r="1"/></svg>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -302,36 +248,7 @@
 
     <footer class="footer">
       <p>&copy; 2026 Samay Dudharejiya. All rights reserved.</p>
-      <div class="background-control">
-        <label><input type="checkbox" data-background-toggle checked /> Background effects</label>
-      </div>
     </footer>
-
-    <div class="github-popup" data-github-popup-box hidden aria-hidden="true">
-      <div class="github-popup__title">github preview</div>
-      <div class="github-popup__body">
-        <p>$ open repository</p>
-        <p>Hover a project GitHub link to preview details.</p>
-      </div>
-    </div>
-
-    <div class="project-modal" data-project-modal hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
-      <button class="project-modal__backdrop" type="button" data-modal-close aria-label="Close project quick view"></button>
-      <div class="project-modal__panel" role="document">
-        <div class="project-modal__top">
-          <p class="eyebrow" data-modal-type>Project Quick View</p>
-          <button class="project-modal__close" type="button" data-modal-close aria-label="Close project quick view">x</button>
-        </div>
-        <h2 id="project-modal-title" data-modal-title>Project</h2>
-        <p class="project-modal__description" data-modal-description></p>
-        <div class="modal-tags" data-modal-tech></div>
-        <div class="project-modal__features">
-          <p class="panel-title">key features</p>
-          <ul data-modal-features></ul>
-        </div>
-        <div class="project-modal__actions" data-modal-actions></div>
-      </div>
-    </div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>
