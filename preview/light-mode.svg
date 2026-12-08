@@ -25,7 +25,7 @@
   <rect x="930" y="210" width="330" height="390" rx="28" fill="rgba(255,255,255,0.96)" stroke="rgba(7,19,29,0.12)"/>
   <text x="964" y="270" font-family="IBM Plex Mono, monospace" font-size="16" fill="#657482">theme preview</text>
   <text x="964" y="334" font-family="IBM Plex Mono, monospace" font-size="18" fill="#07131d">$ whoami</text>
-  <text x="964" y="372" font-family="IBM Plex Mono, monospace" font-size="18" fill="#42505d">Samay Dudhrejiya</text>
+  <text x="964" y="372" font-family="IBM Plex Mono, monospace" font-size="18" fill="#42505d">Samay Dudharejiya</text>
   <text x="964" y="430" font-family="IBM Plex Mono, monospace" font-size="18" fill="#07131d">$ status</text>
   <text x="964" y="468" font-family="IBM Plex Mono, monospace" font-size="18" fill="#42505d">Polished and readable</text>
 </svg>

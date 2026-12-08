@@ -28,8 +28,8 @@
 
   <rect x="40" y="280" width="900" height="540" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(188,214,233,0.12)"/>
   <text x="76" y="336" font-family="IBM Plex Mono, monospace" font-size="18" fill="#8ef0c8">Available for freelance and full-time roles</text>
-  <text x="76" y="398" font-family="Space Grotesk, sans-serif" font-size="66" font-weight="700" fill="#eef4f8">I build clean, fast,</text>
-  <text x="76" y="466" font-family="Space Grotesk, sans-serif" font-size="66" font-weight="700" fill="#8ef0c8">modern web experiences.</text>
+  <text x="76" y="398" font-family="Space Grotesk, sans-serif" font-size="66" font-weight="700" fill="#eef4f8">I build practical tools,</text>
+  <text x="76" y="466" font-family="Space Grotesk, sans-serif" font-size="66" font-weight="700" fill="#8ef0c8">security and AI software.</text>
   <text x="76" y="535" font-family="Space Grotesk, sans-serif" font-size="24" fill="#9fb0be">Terminal-inspired portfolio with motion, cards, and polished interactions.</text>
   <rect x="76" y="584" width="160" height="52" rx="26" fill="url(#accent)"/>
   <text x="156" y="617" font-family="IBM Plex Mono, monospace" font-size="16" fill="#061015" text-anchor="middle">Explore Work</text>
@@ -39,7 +39,7 @@
   <rect x="980" y="280" width="380" height="540" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(188,214,233,0.12)"/>
   <text x="1016" y="336" font-family="IBM Plex Mono, monospace" font-size="16" fill="#9fb0be">samay@portfolio - bash</text>
   <text x="1016" y="392" font-family="IBM Plex Mono, monospace" font-size="18" fill="#dce7ef">$ whoami</text>
-  <text x="1016" y="430" font-family="IBM Plex Mono, monospace" font-size="18" fill="#eef4f8">Samay Dudhrejiya</text>
+  <text x="1016" y="430" font-family="IBM Plex Mono, monospace" font-size="18" fill="#eef4f8">Samay Dudharejiya</text>
   <text x="1016" y="490" font-family="IBM Plex Mono, monospace" font-size="18" fill="#dce7ef">$ role</text>
   <text x="1016" y="528" font-family="IBM Plex Mono, monospace" font-size="18" fill="#eef4f8">Frontend / Web Developer</text>
   <text x="1016" y="588" font-family="IBM Plex Mono, monospace" font-size="18" fill="#dce7ef">$ focus</text>

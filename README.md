@@ -1,6 +1,6 @@
-# Samay Dudhrejiya - Developer Portfolio
+# Samay Dudharejiya - Developer Portfolio
 
-A modern, high-performance personal portfolio with a terminal-inspired UI, designed to showcase projects, skills, and creativity in an interactive way.
+A terminal-inspired developer portfolio for full-stack, security, OCR, browser extension, and desktop software projects.
 
 ## Live Demo
 
@@ -26,25 +26,11 @@ View Portfolio: [https://samay-dev-portfolio.vercel.app/](https://samay-dev-port
 
 ## Featured Projects
 
-Projects showcased in the portfolio:
+Featured cards and Other Work are generated from the single data file src/projects.ts. Update that module to add a project. Featured project screenshots can be placed at public/project-previews/<project-id>.webp; set screenshot on its project record to that relative public path.
 
-- Personal AI Assistant
-- Media Downloader Extension
-- Game Store
-- DevDock
-- AirTouch
-- DontTrust
-- VisionText-AI
-- Cookie-Sync
-- Fun-Game
-- SAMAY-PORTFOLIO
-- CodeGuard OS
-- RepoGalaxy
-- PDFShield Pro
-- Samay-dev-portfolio
-- Samay.github.io
-- SAMAY
-- 1SAMAY
+Flagship projects: CodeGuard OS, PDFShield Pro, VisionText AI, RepoGalaxy, Cookie Sync, and Personal AI Assistant.
+
+Other Work: DevDock, AirTouch, DontTrust, Media Downloader Extension, Game Store, Fun Game, Samay Portfolio, and this portfolio.
 
 ## Code City Simulation
 
@@ -83,7 +69,7 @@ Open the portfolio and click **Enter Code City** or the **Code City** nav item. 
 
 ### Editing City Data
 
-Project data starts in `src/main.ts` in the `projects` array. Code City converts that list into local city data in `src/codeCityData.ts`.
+Project data lives in src/projects.ts and drives the featured cards, Other Work, filters, counters, and Code City. Code City converts that list into local city data in `src/codeCityData.ts`.
 
 To customize buildings, scores, folders, file roles, or future parser output, edit:
 
@@ -137,3 +123,8 @@ This project is open-source and available under the MIT License.
 ## Support
 
 If you like this project, consider giving it a star on GitHub. It really helps!
+
+
+## Project screenshots
+
+Featured card image slots use public/project-previews/<project-id>.webp. Add an image there and set the matching screenshot field in src/projects.ts to project-previews/<project-id>.webp.

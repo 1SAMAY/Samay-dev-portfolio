@@ -1,233 +1,7 @@
+import { projects, type ProjectMeta, type ProjectCategory } from "./projects";
 import "../styles.css";
 
 type Theme = "light" | "dark";
-type ProjectCategory = "AI" | "Web" | "Extension" | "Game" | "Security" | "Portfolio";
-type ProjectStatus = "Live" | "GitHub" | "Demo" | "Offline";
-
-type ProjectMeta = {
-  id: string;
-  title: string;
-  repoName: string;
-  type: string;
-  status: ProjectStatus;
-  categories: ProjectCategory[];
-  description: string;
-  tech: string[];
-  features: string[];
-  github: string;
-  live?: string;
-};
-
-const projects: ProjectMeta[] = [
-  {
-    id: "personal-ai-assistant",
-    title: "Personal AI Assistant",
-    repoName: "Personal-AI-Assistant",
-    type: "AI productivity tool",
-    status: "GitHub",
-    categories: ["AI"],
-    description: "An intelligent assistant for everyday productivity, task handling, and smoother personal workflows.",
-    tech: ["Python", "AI", "Automation"],
-    features: ["Task-focused assistant workflow", "Local productivity experiments", "Practical automation patterns"],
-    github: "https://github.com/1SAMAY/Personal-AI-Assistant",
-  },
-  {
-    id: "media-downloader-extension",
-    title: "Media Downloader Extension",
-    repoName: "media-downloader-extension",
-    type: "Browser extension",
-    status: "GitHub",
-    categories: ["Extension"],
-    description: "A browser extension designed to make downloading media quicker and more convenient from supported websites.",
-    tech: ["JavaScript", "Extension", "Browser APIs"],
-    features: ["Extension-first UI", "Browser workflow support", "Fast access to supported media actions"],
-    github: "https://github.com/1SAMAY/media-downloader-extension",
-  },
-  {
-    id: "game-store",
-    title: "Game Store",
-    repoName: "Game_Store",
-    type: "E-commerce storefront",
-    status: "Demo",
-    categories: ["Web", "Game"],
-    description: "A polished game store concept focused on browsing titles, categories, and product presentation.",
-    tech: ["PHP", "Storefront", "UI"],
-    features: ["Product-style game cards", "Category browsing concept", "Live deployed storefront"],
-    github: "https://github.com/1SAMAY/Game_Store",
-    live: "https://game-store-1-8ibl.onrender.com",
-  },
-  {
-    id: "devdock",
-    title: "DevDock",
-    repoName: "DevDock",
-    type: "Developer productivity UI",
-    status: "GitHub",
-    categories: ["Web"],
-    description: "A developer-focused workspace concept for organizing tools, tasks, and daily work in one clean interface.",
-    tech: ["JavaScript", "Productivity", "Dashboard"],
-    features: ["Workspace-style layout", "Developer tool organization", "Clean command-center presentation"],
-    github: "https://github.com/1SAMAY/DevDock",
-  },
-  {
-    id: "airtouch",
-    title: "AirTouch",
-    repoName: "AirTouch",
-    type: "Desktop AI controller",
-    status: "GitHub",
-    categories: ["AI"],
-    description: "A Python webcam controller that uses hand gestures to move the cursor, click, scroll, and trigger useful system actions.",
-    tech: ["Python", "Computer Vision", "Desktop"],
-    features: ["Gesture-based control", "Mouse and scroll actions", "Webcam-powered interface"],
-    github: "https://github.com/1SAMAY/AirTouch",
-  },
-  {
-    id: "donttrust",
-    title: "DontTrust",
-    repoName: "DontTrust",
-    type: "Desktop simulation",
-    status: "GitHub",
-    categories: ["Security"],
-    description: "A Windows-style Python desktop simulation built for visual practice with a dramatic command-prompt interface.",
-    tech: ["Python", "Desktop", "Simulation"],
-    features: ["Windows-inspired visual flow", "Command-prompt styling", "Desktop practice project"],
-    github: "https://github.com/1SAMAY/DontTrust",
-  },
-  {
-    id: "visiontext-ai",
-    title: "VisionText AI",
-    repoName: "VisionText-AI",
-    type: "AI OCR web app",
-    status: "Live",
-    categories: ["AI", "Web"],
-    description: "A production-ready OCR web app that converts images, screenshots, camera captures, and scanned PDFs into editable text.",
-    tech: ["JavaScript", "OCR", "AI"],
-    features: ["Image and screenshot OCR", "Camera capture workflow", "Scanned PDF text extraction"],
-    github: "https://github.com/1SAMAY/VisionText-AI",
-    live: "https://ai-photo-to-text-website-ocr.vercel.app",
-  },
-  {
-    id: "cookie-sync",
-    title: "Cookie Sync",
-    repoName: "Cookie-Sync",
-    type: "Security browser extension",
-    status: "GitHub",
-    categories: ["Extension", "Security"],
-    description: "A Manifest V3 Chrome extension for cookie export, preview, import, validation, restoration, and auth security review.",
-    tech: ["JavaScript", "MV3", "Security"],
-    features: ["Cookie export and import", "Validation and restoration", "Authentication security review"],
-    github: "https://github.com/1SAMAY/Cookie-Sync",
-  },
-  {
-    id: "fun-game",
-    title: "Fun Game",
-    repoName: "Fun-Game",
-    type: "Browser game",
-    status: "GitHub",
-    categories: ["Game", "Web"],
-    description: "A responsive Whack-a-Mole browser game with a timer challenge, real-time scoring, combo bonuses, and animated UI effects.",
-    tech: ["JavaScript", "Game UI", "Animation"],
-    features: ["Timer challenge", "Real-time scoring", "Combo bonuses and animated UI"],
-    github: "https://github.com/1SAMAY/Fun-Game",
-  },
-  {
-    id: "samay-portfolio",
-    title: "Samay Portfolio",
-    repoName: "SAMAY-PORTFOLIO",
-    type: "Portfolio experience",
-    status: "Live",
-    categories: ["Portfolio", "Web"],
-    description: "A React, TypeScript, and Tailwind portfolio experience with cinematic sections, animated loading, and project cards.",
-    tech: ["TypeScript", "React", "Tailwind"],
-    features: ["Cinematic sections", "Animated loading flow", "Live deployed portfolio"],
-    github: "https://github.com/1SAMAY/SAMAY-PORTFOLIO",
-    live: "https://project-goal-create-a-modern-futuri.vercel.app",
-  },
-  {
-    id: "codeguard-os",
-    title: "CodeGuard OS",
-    repoName: "CodeGuard-OS-",
-    type: "Offline security scanner",
-    status: "Offline",
-    categories: ["Security", "Web"],
-    description: "An offline source code analysis platform with local scanning, security scoring, reports, and Windows desktop packaging.",
-    tech: ["Python", "FastAPI", "Next.js", "SQLite"],
-    features: ["ZIP and local folder scans", "Security vulnerability detection", "HTML and PDF report generation"],
-    github: "https://github.com/1SAMAY/CodeGuard-OS-",
-  },
-  {
-    id: "repogalaxy",
-    title: "RepoGalaxy",
-    repoName: "-RepoGalaxy",
-    type: "3D GitHub visualizer",
-    status: "GitHub",
-    categories: ["Web"],
-    description: "A pure client-side GitHub visualizer that turns public users or repositories into interactive 3D repo and project graphs.",
-    tech: ["JavaScript", "3D Graph", "GitHub API"],
-    features: ["User and repo visualization", "Interactive 3D project graph", "Client-side only architecture"],
-    github: "https://github.com/1SAMAY/-RepoGalaxy",
-  },
-  {
-    id: "pdfshield-pro",
-    title: "PDFShield Pro",
-    repoName: "PDFShield-Pro",
-    type: "PDF security suite",
-    status: "Offline",
-    categories: ["Security", "Web"],
-    description: "A local PDF protection suite with encryption, authorized unlocking, batch processing, privacy handling, and a polished dashboard.",
-    tech: ["TypeScript", "FastAPI", "PDF", "Docker"],
-    features: ["PDF encryption workflows", "Authorized unlock support", "Batch processing with local privacy"],
-    github: "https://github.com/1SAMAY/PDFShield-Pro",
-  },
-  {
-    id: "samay-dev-portfolio",
-    title: "Samay Dev Portfolio",
-    repoName: "Samay-dev-portfolio",
-    type: "Current portfolio",
-    status: "Live",
-    categories: ["Portfolio", "Web"],
-    description: "The current personal portfolio site with dark/light mode, animated UI, project sections, and downloadable resume support.",
-    tech: ["TypeScript", "Vite", "CSS"],
-    features: ["Interactive project showcase", "Generated resume PDF", "Fast Vite static build"],
-    github: "https://github.com/1SAMAY/Samay-dev-portfolio",
-    live: "https://samay-dev-portfolio.vercel.app",
-  },
-  {
-    id: "samay-github-io",
-    title: "Samay GitHub IO",
-    repoName: "Samay.github.io",
-    type: "GitHub Pages site",
-    status: "GitHub",
-    categories: ["Portfolio", "Web"],
-    description: "A GitHub Pages repository reserved for publishing static portfolio experiments, web pages, and personal site assets.",
-    tech: ["GitHub Pages", "Static Site", "Portfolio"],
-    features: ["Static publishing target", "Portfolio experiments", "Personal site assets"],
-    github: "https://github.com/1SAMAY/Samay.github.io",
-  },
-  {
-    id: "samay",
-    title: "SAMAY",
-    repoName: "SAMAY",
-    type: "Personal repository",
-    status: "GitHub",
-    categories: ["Portfolio"],
-    description: "A personal GitHub repository for profile content, learning experiments, and developer identity material connected to the main portfolio.",
-    tech: ["GitHub", "Profile", "Portfolio"],
-    features: ["Profile materials", "Learning experiments", "Portfolio identity content"],
-    github: "https://github.com/1SAMAY/SAMAY",
-  },
-  {
-    id: "1samay",
-    title: "1SAMAY",
-    repoName: "1SAMAY",
-    type: "GitHub profile README",
-    status: "GitHub",
-    categories: ["Portfolio"],
-    description: "The GitHub profile repository for account-level README content, profile presentation, and public developer portfolio links.",
-    tech: ["GitHub", "README", "Profile"],
-    features: ["Profile README content", "Public portfolio links", "Developer identity surface"],
-    github: "https://github.com/1SAMAY/1SAMAY",
-  },
-];
 
 const body = document.body;
 const progress = document.querySelector<HTMLSpanElement>("[data-progress]");
@@ -243,13 +17,59 @@ const projectSpotlight = document.querySelector<HTMLElement>("[data-project-spot
 const projectModal = document.querySelector<HTMLElement>("[data-project-modal]");
 const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav a"));
 const sections = Array.from(document.querySelectorAll<HTMLElement>("main section[id]"));
-const revealTargets = document.querySelectorAll<HTMLElement>(
-  ".boot-card, .hero-copy, .terminal-card, .featured-card, .project-card, .about-card, .contact-card, .section-head, .more-head, .project-controls, .project-results, .stats-strip, .stack-grid, .footer-marquee"
+const getRevealTargets = () => document.querySelectorAll<HTMLElement>(
+  ".boot-card, .hero-copy, .terminal-card, .featured-card, .project-card, .about-card, .contact-card, .section-head, .more-head, .project-controls, .project-results, .stack-groups"
 );
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
 const projectByTitle = new Map(projects.map((project) => [project.title.replace(/[^a-z0-9]/gi, "").toLowerCase(), project]));
+
+const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+}[char]!));
+
+const renderProjectCards = () => {
+  const featuredRoot = document.querySelector<HTMLElement>("[data-featured-projects]");
+  const otherRoot = document.querySelector<HTMLElement>("[data-other-projects]");
+  const featuredOrder = ["codeguard-os", "pdfshield-pro", "visiontext-ai", "repogalaxy", "cookie-sync", "personal-ai-assistant"];
+  const otherOrder = ["devdock", "airtouch", "donttrust", "media-downloader-extension", "game-store", "fun-game", "samay-portfolio", "samay-dev-portfolio"];
+  const cardMarkup = (project: ProjectMeta, featured: boolean) => {
+    const e = escapeHtml;
+    const screenshot = featured
+      ? project.screenshot
+        ? `<img class="project-screenshot-image" src="/${e(project.screenshot)}" alt="${e(project.title)} project screenshot" loading="lazy" />`
+        : `<div class="project-screenshot" role="img" aria-label="Screenshot placeholder for ${e(project.title)}"><span>Project preview</span><small>Add image at public/project-previews/${e(project.id)}.webp</small></div>`
+      : "";
+    const problem = featured ? `<p class="project-problem"><strong>Problem:</strong> ${e(project.problem ?? project.description)}</p>` : "";
+    const features = featured ? `<ul class="project-feature-list">${project.features.slice(0, 5).map((item) => `<li>${e(item)}</li>`).join("")}</ul>` : "";
+    const tags = project.tech.map((item) => `<span>${e(item)}</span>`).join("");
+    const demo = project.live ? `<a href="${e(project.live)}" target="_blank" rel="noreferrer">Live Demo</a>` : "";
+    return `<article class="${featured ? "featured-card" : "project-card"}${featured && project.id === "codeguard-os" ? " large" : ""}">
+      <div class="${featured ? "card-label" : "project-top"}"><span>${e(project.type)}</span><span>${e(project.categories.join(" · "))}</span></div>
+      <h3>${e(project.title)}</h3>${screenshot}<p>${e(project.description)}</p>${problem}${features}
+      <div class="tag-row">${tags}</div><div class="project-links">${demo}<a href="${e(project.github)}" target="_blank" rel="noreferrer" data-github-popup="${e(project.repoName)}">GitHub</a></div>
+    </article>`;
+  };
+  if (featuredRoot) featuredRoot.innerHTML = projects.filter((project) => project.featured)
+    .sort((a, b) => featuredOrder.indexOf(a.id) - featuredOrder.indexOf(b.id))
+    .map((project) => cardMarkup(project, true)).join("");
+  if (otherRoot) otherRoot.innerHTML = projects.filter((project) => !project.featured)
+    .sort((a, b) => otherOrder.indexOf(a.id) - otherOrder.indexOf(b.id))
+    .map((project) => cardMarkup(project, false)).join("");
+  const count = document.querySelector<HTMLElement>("[data-featured-count]");
+  if (count) count.textContent = String(projects.filter((project) => project.featured).length);
+  const total = document.querySelector<HTMLElement>("[data-project-count]");
+  if (total) total.textContent = String(projects.length);
+  const techCount = document.querySelector<HTMLElement>("[data-tech-count]");
+  if (techCount) {
+    const technologies = new Set(Array.from(document.querySelectorAll<HTMLElement>("[data-tech-list]"))
+      .flatMap((item) => item.textContent?.split(",").map((technology) => technology.trim()) ?? []));
+    techCount.textContent = String(technologies.size);
+  }
+  const results = document.querySelector<HTMLElement>("[data-project-results]");
+  if (results) results.textContent = `${projects.length} projects ready`;
+};
 
 let moreExpanded = false;
 let activeFilter: ProjectCategory | "All" = "All";
@@ -258,7 +78,7 @@ let lastModalTrigger: HTMLElement | null = null;
 
 const animateBootBar = () => {
   if (!progress) return;
-  const delays = [200, 650, 1100, 1650, 2250, 2900, 3400];
+  const delays = [80, 220, 390, 560, 720, 880, 1040];
   delays.forEach((delay, index) => {
     window.setTimeout(() => {
       progress.style.width = `${Math.min(18 + index * 13, 100)}%`;
@@ -310,6 +130,53 @@ const initTheme = () => {
   themeToggle?.addEventListener("click", () => {
     const nextTheme: Theme = body.dataset.theme === "light" ? "dark" : "light";
     setTheme(nextTheme);
+  });
+};
+
+const initIntro = () => {
+  const card = document.querySelector<HTMLElement>("[data-boot-card]");
+  const skip = document.querySelector<HTMLButtonElement>("[data-skip-intro]");
+  const alreadySeen = sessionStorage.getItem("portfolio-intro-seen") === "true";
+  if (!card) return;
+  if (alreadySeen) {
+    card.hidden = true;
+    return;
+  }
+  const finish = () => {
+    sessionStorage.setItem("portfolio-intro-seen", "true");
+    card.hidden = true;
+  };
+  const timeout = window.setTimeout(finish, prefersReducedMotion.matches ? 0 : 1350);
+  skip?.addEventListener("click", () => {
+    window.clearTimeout(timeout);
+    finish();
+  }, { once: true });
+};
+
+const initBackgroundToggle = () => {
+  const toggle = document.querySelector<HTMLInputElement>("[data-background-toggle]");
+  if (!toggle) return;
+  const enabled = localStorage.getItem("background-effects") !== "off";
+  toggle.checked = enabled;
+  body.classList.toggle("effects-disabled", !enabled);
+  toggle.addEventListener("change", () => {
+    body.classList.toggle("effects-disabled", !toggle.checked);
+    localStorage.setItem("background-effects", toggle.checked ? "on" : "off");
+    body.dispatchEvent(new Event("backgroundeffectschange"));
+  });
+};
+
+const initCopyEmail = () => {
+  const button = document.querySelector<HTMLButtonElement>("[data-copy-email]");
+  const feedback = document.querySelector<HTMLElement>("[data-copy-feedback]");
+  button?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("samay4932@gmail.com");
+      if (feedback) feedback.textContent = "Copied";
+      window.setTimeout(() => { if (feedback) feedback.textContent = ""; }, 1800);
+    } catch {
+      if (feedback) feedback.textContent = "Copy unavailable; use the email link.";
+    }
   });
 };
 
@@ -698,7 +565,7 @@ const initGithubPopup = () => {
 };
 
 const initReveal = () => {
-  revealTargets.forEach((el, index) => {
+  getRevealTargets().forEach((el, index) => {
     el.classList.add("reveal", `reveal-delay-${Math.min((index % 5) + 1, 5)}`);
   });
 
@@ -717,7 +584,7 @@ const initReveal = () => {
     }
   );
 
-  revealTargets.forEach((target) => observer.observe(target));
+  getRevealTargets().forEach((target) => observer.observe(target));
 };
 
 const initScrollSpy = () => {
@@ -780,7 +647,7 @@ const initParticles = () => {
   if (!ctx) return;
 
   const reduceMotion = prefersReducedMotion.matches;
-  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const dpr = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
   const particles: Particle[] = [];
   const pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
 
@@ -800,7 +667,7 @@ const initParticles = () => {
 
   const spawnParticles = () => {
     particles.length = 0;
-    const count = Math.min(72, Math.max(40, Math.floor(window.innerWidth / 18)));
+    const count = Math.min(window.innerWidth < 600 ? 24 : 56, Math.floor(window.innerWidth / 24));
     const colors = palette();
 
     for (let i = 0; i < count; i += 1) {
@@ -870,11 +737,17 @@ const initParticles = () => {
     }
   };
 
-  const tick = () => {
-    draw();
-    if (!reduceMotion) {
-      requestAnimationFrame(tick);
+  let frameId = 0;
+  let lastFrame = 0;
+  const frameInterval = 1000 / 30;
+  const tick = (now: number) => {
+    frameId = 0;
+    if (document.hidden || body.classList.contains("effects-disabled")) return;
+    if (now - lastFrame >= frameInterval) {
+      draw();
+      lastFrame = now;
     }
+    if (!reduceMotion) frameId = requestAnimationFrame(tick);
   };
 
   const refresh = () => {
@@ -890,9 +763,12 @@ const initParticles = () => {
   });
 
   refresh();
-  if (!reduceMotion) {
-    requestAnimationFrame(tick);
-  }
+  const start = () => { if (!reduceMotion && !document.hidden && !body.classList.contains("effects-disabled") && !frameId) frameId = requestAnimationFrame(tick); };
+  const stop = () => { if (frameId) cancelAnimationFrame(frameId); frameId = 0; };
+  document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+  body.addEventListener("backgroundeffectschange", () => body.classList.contains("effects-disabled") ? stop() : start());
+  window.addEventListener("pagehide", stop, { once: true });
+  start();
 };
 
 const initMagneticButtons = () => {
@@ -926,7 +802,11 @@ const initMicroInteractions = () => {
   });
 };
 
+renderProjectCards();
 initTheme();
+initIntro();
+initBackgroundToggle();
+initCopyEmail();
 initMoreProjects();
 initProjectExperience();
 initProjectModal();
